@@ -1,15 +1,31 @@
-# Kamran Ansari
+![Kamran Ansari · Physics, quantum information and analysis at Stanford University. The curves show Fourier sums as the number of waves increases.](assets/interference.svg)
 
-I study physics at Stanford and work on quantum information and mathematical analysis.
+My research asks how sharply waves can concentrate and how reliably noisy quantum circuits can process a signal.
+
+[Mathematical questions](#resolutions-to-open-mathematical-questions) · [Quantum research](#selected-quantum-research)
 
 ## Resolutions to open mathematical questions
 
-### [Sharp Fourier norm bounds above two and the transition at four](https://github.com/kansari123/fourier-norm-bounds)
+### [How high can a sum of waves peak?](https://github.com/kansari123/fourier-norm-bounds)
 
-**How high can a sum of waves peak if we fix its average size?** Tamás Erdélyi asked how the answer changes when the input exponent exceeds two.
+*Sharp Fourier norm bounds above two and the transition at four* · December 2026
 
-With the $L^4$ norm fixed at one, two familiar constructions both give a peak of order $\sqrt n$ for $n$ waves. By combining peaks of different widths in one sum, we gain a factor of $(\log(2n))^{1/4}$. The matching upper bound shows that this is the entire gain, up to constant factors.
+**The open problem.** How big a spike can an average hide? For a sum of $n$ waves, we knew how to bound the peak from the mean square. [In 2016, Tamás Erdélyi asked](https://arxiv.org/pdf/1602.02315#page=7) what the sharp bound becomes when we average higher powers, giving more weight to the largest values.
 
-![Three building blocks from Section 2 of the paper. All start at height one and their peaks narrow as m rises from 2 to 4 to 8.](assets/peak-widths.svg)
+**The answer.** The paper gives matching bounds for every fixed exponent above two. The surprise comes at four. Set the average of $|f|^4$ to one. Erdélyi’s examples reached peaks of order $\sqrt n$, while his upper bound allowed $n^{3/4}$. Combining [peaks of several widths](assets/peak-widths.svg) in one signal gives the sharp scale
 
-[Read the paper](https://github.com/kansari123/fourier-norm-bounds/blob/main/paper/fourier-norm-bounds.pdf) · [See a worked example](https://github.com/kansari123/fourier-norm-bounds/blob/main/examples/README.md) · [Inspect the Lean proof](https://github.com/kansari123/fourier-norm-bounds/tree/main/lean) · [Original question](https://arxiv.org/pdf/1602.02315#page=7)
+$$
+\sqrt n\,(\log(2n))^{1/4}.
+$$
+
+**Why it matters.** If every wave completes a whole number of cycles in the observation interval, the peak is at most $\sqrt n$. With arbitrary frequencies, the peak can exceed **any fixed multiple** of $\sqrt n$ as $n$ grows. The fourth root of the logarithm tells us how far the familiar bound can fail.
+
+[**Read the paper**](https://github.com/kansari123/fourier-norm-bounds/blob/main/paper/fourier-norm-bounds.pdf) · [See the original bounds](https://github.com/kansari123/fourier-norm-bounds#what-was-open) · [Try eight waves](https://github.com/kansari123/fourier-norm-bounds/blob/main/examples/README.md) · [Check the Lean proof](https://github.com/kansari123/fourier-norm-bounds/tree/main/lean)
+
+## Selected quantum research
+
+| Research | Question |
+| --- | --- |
+| [Error-aware quantum signal processing](https://github.com/kansari123/eaqsp) | Can two circuits compute the same polynomial while responding differently to the same phase errors? |
+| [Adaptive phase estimation](https://github.com/kansari123/Adaptive-Phase-Estimation-w-QSP-comparator-on-a-superconducting-processor) | Can a superconducting processor estimate a phase by asking a sequence of yes-or-no questions? |
+| [Quantum spectral atlases](https://github.com/kansari123/Quantum-Spectral-Atlas-for-Infinitely-Large-Graphs) | How many properties of a large graph can we recover from one set of quantum measurements? |
