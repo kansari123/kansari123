@@ -6,11 +6,11 @@ I study [physics at Stanford](https://profiles.stanford.edu/kamran-ansari) and c
 
 **[Sharp Fourier norm bounds above two and the transition at four](https://github.com/kansari123/fourier-norm-bounds#readme)** · [PDF](https://github.com/kansari123/fourier-norm-bounds/blob/main/paper/fourier-norm-bounds.pdf) · [Lean proof](https://github.com/kansari123/fourier-norm-bounds/blob/main/lean/Erdelyi.lean#L83)
 
-Suppose you observe a sum of waves for one second. How large can its peak be **during that second** compared with its average size? I proved the sharp growth rates for the powers above two that [Erdélyi left open](https://arxiv.org/pdf/1602.02315#page=7). At four, the key was to line up peaks of different widths.
+This paper answers an open question posed by [Tamás Erdélyi in 2016](https://arxiv.org/pdf/1602.02315#page=7). It establishes sharp bounds on how much an exponential sum’s peak can exceed its average size for every exponent $q>2$.
 
 **[Sharp extrapolation of exponential sums](https://github.com/kansari123/exponential-sum-extrapolation#readme)** · [PDF](https://github.com/kansari123/exponential-sum-extrapolation/blob/main/paper/sharp-extrapolation.pdf) · [Lean proof](https://github.com/kansari123/exponential-sum-extrapolation/blob/main/lean/Main.lean#L70)
 
-How large can the signal get **after that second**? Given its root mean square over the first second, I proved the exact bound at the endpoint and at every distance beyond it. This answers questions from [Erdélyi](https://arxiv.org/pdf/1602.02315#page=4) and [Zhang](https://arxiv.org/pdf/2607.10501v2#page=10). [Two waves](https://github.com/kansari123/exponential-sum-extrapolation/blob/main/examples/README.md) are enough to see why nearly equal frequencies matter.
+This paper answers questions posed by [Tamás Erdélyi](https://arxiv.org/pdf/1602.02315#page=4) and [Ruizhe Zhang](https://arxiv.org/pdf/2607.10501v2#page=10). It gives the exact bound on a signal’s magnitude at and beyond the observed interval, given its root mean square and number of frequencies. [Worked example](https://github.com/kansari123/exponential-sum-extrapolation/blob/main/examples/README.md)
 
 ### Quantum computing
 
