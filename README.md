@@ -6,11 +6,15 @@ I study [physics at Stanford](https://profiles.stanford.edu/kamran-ansari) and c
 
 **[Sharp Fourier norm bounds above two and the transition at four](https://github.com/kansari123/fourier-norm-bounds#readme)** · [PDF](https://github.com/kansari123/fourier-norm-bounds/blob/main/paper/fourier-norm-bounds.pdf) · [Lean proof](https://github.com/kansari123/fourier-norm-bounds/blob/main/lean/Erdelyi.lean#L83)
 
-This paper answers an open question posed by [Tamás Erdélyi in 2016](https://arxiv.org/pdf/1602.02315#page=7). It establishes sharp bounds on how much an exponential sum’s peak can exceed its average size for every exponent $q>2$.
+In 2016, [Tamás Erdélyi](https://arxiv.org/pdf/1602.02315#page=7) asked how large the peak of a sum of $n$ waves can be relative to its average size. His bounds were sharp for powers up to two. The case of higher powers remained open.
+
+This paper establishes the sharp growth rates for every exponent above two. At the critical exponent four, Erdélyi’s estimates left a gap between $\sqrt n$ and $n^{3/4}$. The paper closes that gap by proving that the optimal ratio grows like $\sqrt n\,(\log(2n))^{1/4}$.
 
 **[Sharp extrapolation of exponential sums](https://github.com/kansari123/exponential-sum-extrapolation#readme)** · [PDF](https://github.com/kansari123/exponential-sum-extrapolation/blob/main/paper/sharp-extrapolation.pdf) · [Lean proof](https://github.com/kansari123/exponential-sum-extrapolation/blob/main/lean/Main.lean#L70)
 
-This paper answers questions posed by [Tamás Erdélyi](https://arxiv.org/pdf/1602.02315#page=4) and [Ruizhe Zhang](https://arxiv.org/pdf/2607.10501v2#page=10). It gives the exact bound on a signal’s magnitude at and beyond the observed interval, given its root mean square and number of frequencies. [Worked example](https://github.com/kansari123/exponential-sum-extrapolation/blob/main/examples/README.md)
+For a sum of $n$ waves with root mean square one, [Tamás Erdélyi (2016)](https://arxiv.org/pdf/1602.02315#page=4) asked whether $n$ is the sharp bound at the endpoint of the observation interval. [Ruizhe Zhang (2026)](https://arxiv.org/pdf/2607.10501v2#page=10) asked whether nearly equal frequencies produce the largest possible values beyond that interval.
+
+This paper answers both questions. The endpoint bound is exactly $n$. At every point beyond the interval, the sharp bound equals that for polynomials of degree less than $n$. [Two-wave example](https://github.com/kansari123/exponential-sum-extrapolation/blob/main/examples/README.md)
 
 ### Quantum computing
 
